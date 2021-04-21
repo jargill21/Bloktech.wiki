@@ -28,6 +28,13 @@ Zodat ik een perfect recept kan vinden om een lekker maaltijd te hebben
 5.	Wanneer ik
 
 **# Gekozen Job story:**
-
+Wanneer ik ga gamen, wil ik soorten games vinden die meerdere mensen leuk vinden, zodat ik nieuwe mensen kan leren kennen en discussies kan houden over die spelletjes.
 
 **# Requirements list:**
+1. like functie
+2. chat functie 1 op 1 of een groupchat met een aantal personen
+3. Filterless-filtering functie
+4. login
+5. type games
+6. profiel bijwerken
+
