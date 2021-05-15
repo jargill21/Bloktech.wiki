@@ -1,4 +1,4 @@
-Chapter 15: Handling events
+**Chapter 15: Handling events**
 
 Event handlers
 Event handlers zijn events die in onze webpagina's voorkomen en maken het mogelijk voor ons om events te detecteren en daarop te reageren.
@@ -13,7 +13,7 @@ Als je op een toets drukt, worden "keydown" en "keyup" gebeurtenissen geactiveer
 
 Scrollen kan worden gedetecteerd met de "scroll" gebeurtenis, en focusveranderingen kunnen worden gedetecteerd met de "focus" en "vervaging" gebeurtenissen. Wanneer het document klaar is met laden, wordt er een "laad" gebeurtenis in het venster getoond.
 
-Chapter 18: HTTP and Forms
+**Chapter 18: HTTP and Forms**
 
 Hoe werkt de HTTP protocol?
 Dit werkt als volgt een client stuurt een verzoek dat een methode (meestal GET) en een pad bevat dat een bron identificeert. De server beslist vervolgens wat hij met het verzoek doet en reageert met een statuscode en een antwoordtekst. Zowel verzoeken als antwoorden kunnen kopteksten bevatten die aanvullende informatie geven.
