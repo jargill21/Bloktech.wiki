@@ -1,6 +1,6 @@
-****Welcome to the Bloktech wiki!
+## Welcome to the Bloktech wiki!
 
-Hier in behandel ik alles over mijn match-making app.
+**Hier in behandel ik alles over mijn match-making app.**
 
 # Project-tech/Concept:
 * [Jobstories](https://github.com/jargill21/Bloktech/wiki/Job-stories)
