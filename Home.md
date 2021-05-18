@@ -1,4 +1,4 @@
-Welcome to the Bloktech wiki!
+****Welcome to the Bloktech wiki!
 
 Hier in behandel ik alles over mijn match-making app.
 
@@ -26,5 +26,7 @@ Hier in behandel ik alles over mijn match-making app.
 * [Codeplan](https://github.com/jargill21/Bloktech/wiki/Front-end:-Codeplan)
 * [Scope](https://github.com/jargill21/Bloktech/wiki/Scope)
 * [Context](https://github.com/jargill21/Bloktech/wiki/Context)
+* [Hoisting](https://github.com/jargill21/Bloktech/wiki/Front-end:-Hoisting)
+* [Closures](https://github.com/jargill21/Bloktech/wiki/Front-end:-Closures)
 
 
