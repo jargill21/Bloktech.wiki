@@ -53,4 +53,4 @@ if (true) {
 
 console.log(name); // logs 'Ben'
 
-Geraadpleegd: https://scotch.io/tutorials/understanding-scope-in-javascript#toc-what-is-scope-
+Geraadpleegd op 18 Mei 2021:  Ahmed, H. (2019, 8 juli). Understanding Scope in JavaScript. Scotch.https://scotch.io/tutorials/understanding-scope-in-javascript#toc-what-is-scope-
