@@ -34,6 +34,7 @@ Ook al noemen we de functie eerst in onze code, voordat de functie wordt geschre
 
 hoisting werkt goed met andere gegeven stypen en variabelen. De variabelen kunnen worden geïnitialiseerd en gebruikt voordat ze worden gedeclareerd.
 
-Geraadpleegde bronnen:
+**Geraadpleegde bronnen:**
+
 Hoisting in Javascript. (n.d.). Medium.Com. Geraadpleegd op 18 Mei, 2021, from https://medium.com/swlh/hoisting-in-javascript-10729798a326
 Hoisting - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2021, 28 april). MDN. https://developer.mozilla.org/en-US/docs/Glossary/Hoisting?retiredLocale=nl
