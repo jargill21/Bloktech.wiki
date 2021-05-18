@@ -13,7 +13,8 @@ Git werd ontwikkeld toen de Linux-kernel en Bitkeeper het begaven. Het Linux-tea
 * Strong support for non-lineair development
 * Fully distributed
 * Able to handle large projects
-* Local Version Control Systems
+
+* **Local Version Control Systems**
 
 Met lokaal versiebeheer kopieer je een bestand naar een andere directory. (invoering). Wat erg foutgevoelig is: de directory vergeten of naar het verkeerde bestand schrijven. Voor dit probleem zijn lokale versiecontroles ontwikkeld, met slechts een eenvoudige kleine database om wijzigingen bij te houden. Maar toch ... zeer foutgevoelig.
 
@@ -36,4 +37,6 @@ Git heeft drie hoofdstatussen waarin uw bestanden zich kunnen bevinden.
 
 * **Gewijzigd:** je hebt het bestand gewijzigd maar hebt (nog) niet gecommiteerd in je database. 
 * **Staged:** je hebt een gewijzigd bestand in zijn huidige versie gemarkeerd om naar je volgende commit-snapshot te gaan. 
-* **Committed:** de gegevens worden veilig opgeslagen in uw lokale database. (gedaan)
+* **Committed:** de gegevens worden veilig opgeslagen in uw lokale database.
+
+Geraadpleegd: https://git-scm.com/book/en/v2
