@@ -19,3 +19,5 @@
 4. [Codeplan](https://github.com/jargill21/Bloktech/wiki/Front-end:-Codeplan)
 5. [Scope](https://github.com/jargill21/Bloktech/wiki/Scope)
 6. [Context](https://github.com/jargill21/Bloktech/wiki/Context)
+7. [Hoisting](https://github.com/jargill21/Bloktech/wiki/Front-end:-Hoisting)
+8. [Closures](https://github.com/jargill21/Bloktech/wiki/Front-end:-Closures)
